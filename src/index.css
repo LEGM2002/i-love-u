@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Puritan:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-cozy-sans: "Dancing Script", sans-serif;
+  --font-cozy-serif: "Puritan", sans-serif;
+} 
+:root {
+  --bg-color: #E2EAFC;
+  --title-color: #A3BFFF;
+  --subtitle-color: #B3C9FE;
+  --text-color: #555B6E;
+}
+
+body{
+  margin:0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Puritan", sans-serif;
+}
